@@ -6,8 +6,8 @@ Roadmap of project <br><br>
 * <s>Add id generation</s>
 * <s>Add calculation of node amounts after adding transaction</s>
 * <s>Add client model<s>
-* Add tags
 * Create editing option
 * Create deleting option
+* Add tags
 * Add caches
 
